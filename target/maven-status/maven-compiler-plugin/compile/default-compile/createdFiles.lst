@@ -1,0 +1,8 @@
+com\example\springai\service\AiChatService.class
+com\example\springai\repository\ChatMessageRepository.class
+com\example\springai\model\ChatResponse.class
+com\example\springai\SpringAiDemoApplication.class
+com\example\springai\model\ChatRequest.class
+com\example\springai\controller\AiDemoController.class
+com\example\springai\entity\ChatMessageEntity.class
+com\example\springai\model\ChatHistoryItem.class

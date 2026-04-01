@@ -1,0 +1,10 @@
+D:\project\Spring-AI\src\main\java\com\example\springai\controller\AiDemoController.java
+D:\project\Spring-AI\src\main\java\com\example\springai\entity\ChatMessageEntity.java
+D:\project\Spring-AI\src\main\java\com\example\springai\exception\GlobalExceptionHandler.java
+D:\project\Spring-AI\src\main\java\com\example\springai\model\ApiError.java
+D:\project\Spring-AI\src\main\java\com\example\springai\model\ChatHistoryItem.java
+D:\project\Spring-AI\src\main\java\com\example\springai\model\ChatRequest.java
+D:\project\Spring-AI\src\main\java\com\example\springai\model\ChatResponse.java
+D:\project\Spring-AI\src\main\java\com\example\springai\repository\ChatMessageRepository.java
+D:\project\Spring-AI\src\main\java\com\example\springai\service\AiChatService.java
+D:\project\Spring-AI\src\main\java\com\example\springai\SpringAiDemoApplication.java
